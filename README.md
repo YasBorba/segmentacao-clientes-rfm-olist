@@ -68,4 +68,4 @@ Clique em **Abrir no Colab** e use *Ambiente de execução → Executar tudo*. O
 
 ## 📬 Contato
 
-[LinkedIn](SEU_LINK_DO_LINKEDIN) · [GitHub](https://github.com/YasBorba)
+[LinkedIn](https://www.linkedin.com/in/yasborba/) · [GitHub](https://github.com/YasBorba)
